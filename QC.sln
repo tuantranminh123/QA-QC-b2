@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QC", "QC\QC.csproj", "{FE3414AA-7BC2-4A8E-95F8-5CF9FCB6EAE9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QCTest2", "QCTest2\QCTest2.csproj", "{FF544DA1-B9D2-4666-AB6F-241128AD2F7D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FE3414AA-7BC2-4A8E-95F8-5CF9FCB6EAE9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE3414AA-7BC2-4A8E-95F8-5CF9FCB6EAE9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE3414AA-7BC2-4A8E-95F8-5CF9FCB6EAE9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE3414AA-7BC2-4A8E-95F8-5CF9FCB6EAE9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FF544DA1-B9D2-4666-AB6F-241128AD2F7D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FF544DA1-B9D2-4666-AB6F-241128AD2F7D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FF544DA1-B9D2-4666-AB6F-241128AD2F7D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FF544DA1-B9D2-4666-AB6F-241128AD2F7D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2F4671BF-3055-43E5-916A-E97EA3E5054B}
+	EndGlobalSection
+EndGlobal
